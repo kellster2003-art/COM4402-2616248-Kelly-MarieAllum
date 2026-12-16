@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="age next year"/>
+        <attribute name="authors" value="Kelly"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-16 02:25:58 PM"/>
+        <attribute name="created" value="S2VsbHk7S0VMTFktTUFSSUU7MjAyNi0xMi0xNjswMTo1NzoxNiBQTTsyNTkz"/>
+        <attribute name="edited" value="S2VsbHk7S0VMTFktTUFSSUU7MjAyNi0xMi0xNjswMjoyNTo1OCBQTTsxOzI3MDM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="age" type="Integer" array="False" size=""/>
+            <declare name="nextage" type="Integer" array="False" size=""/>
+            <output expression="&quot;What is your current age?&quot;" newline="True"/>
+            <input variable="age"/>
+            <assign variable="nextage" expression="age + 1"/>
+            <output expression="&quot;Next year you will be &quot; &amp; nextage" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
