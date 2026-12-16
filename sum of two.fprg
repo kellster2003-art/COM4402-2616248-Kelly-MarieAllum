@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="sum of two"/>
+        <attribute name="authors" value="Kelly"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-14 11:33:54 AM"/>
+        <attribute name="created" value="S2VsbHk7S0VMTFktTUFSSUU7MjAyNi0xMi0wOTsxMToxNjoxNyBBTTsyNTc3"/>
+        <attribute name="edited" value="S2VsbHk7S0VMTFktTUFSSUU7MjAyNi0xMi0xNDsxMTozMzo1NCBBTTsxOzI2ODE="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, SUM" type="Integer" array="False" size=""/>
+            <output expression="&quot;Enter your first number&quot;" newline="True"/>
+            <input variable="a"/>
+            <output expression="&quot;Enter the seconed number&quot;" newline="True"/>
+            <input variable="b"/>
+            <output expression="a+b" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
