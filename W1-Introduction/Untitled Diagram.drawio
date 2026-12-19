@@ -1,62 +1,9 @@
 <mxfile host="app.diagrams.net">
-  <diagram name="Page-1" id="WKOSdEADeKtc3ntg2wRl">
-    <mxGraphModel dx="1928" dy="1309" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+  <diagram name="Page-1" id="vMPcaJbejX5OQeEpyIAi">
+    <mxGraphModel>
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="mx9uvtDNZHcr2Nceq_RA-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#6a00ff;fontColor=#ffffff;strokeColor=#3700CC;" value="start" vertex="1">
-          <mxGeometry height="60" width="120" x="740" y="60" as="geometry" />
-        </mxCell>
-        <mxCell id="mx9uvtDNZHcr2Nceq_RA-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;" value="total=0&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="120" x="750" y="150" as="geometry" />
-        </mxCell>
-        <mxCell id="mx9uvtDNZHcr2Nceq_RA-5" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="output &quot;enter an item price, or 0 to finish&quot;" vertex="1">
-          <mxGeometry height="60" width="120" x="740" y="245" as="geometry" />
-        </mxCell>
-        <mxCell id="mx9uvtDNZHcr2Nceq_RA-6" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="input price" vertex="1">
-          <mxGeometry height="60" width="120" x="730" y="340" as="geometry" />
-        </mxCell>
-        <mxCell id="mx9uvtDNZHcr2Nceq_RA-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;" value="total=total + price" vertex="1">
-          <mxGeometry height="60" width="120" x="730" y="420" as="geometry" />
-        </mxCell>
-        <mxCell id="mx9uvtDNZHcr2Nceq_RA-10" edge="1" parent="1" source="mx9uvtDNZHcr2Nceq_RA-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="mx9uvtDNZHcr2Nceq_RA-5" value="YES">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="960" y="580" />
-              <mxPoint x="960" y="275" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="mx9uvtDNZHcr2Nceq_RA-12" edge="1" parent="1" source="mx9uvtDNZHcr2Nceq_RA-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="mx9uvtDNZHcr2Nceq_RA-11" value="NO">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="mx9uvtDNZHcr2Nceq_RA-9" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;fillColor=light-dark(#D80073,#FF3399);fontColor=#ffffff;strokeColor=#A50040;" value="price != 0?" vertex="1">
-          <mxGeometry height="100" width="100" x="750" y="530" as="geometry" />
-        </mxCell>
-        <mxCell id="mx9uvtDNZHcr2Nceq_RA-15" edge="1" parent="1" source="mx9uvtDNZHcr2Nceq_RA-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="mx9uvtDNZHcr2Nceq_RA-14" value="YES">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="mx9uvtDNZHcr2Nceq_RA-19" edge="1" parent="1" source="mx9uvtDNZHcr2Nceq_RA-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="mx9uvtDNZHcr2Nceq_RA-16" value="NO">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="mx9uvtDNZHcr2Nceq_RA-11" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;fillColor=light-dark(#D80073,#FF3399);fontColor=#ffffff;strokeColor=#A50040;" value="total &amp;gt; 100?" vertex="1">
-          <mxGeometry height="100" width="100" x="550" y="660" as="geometry" />
-        </mxCell>
-        <mxCell id="mx9uvtDNZHcr2Nceq_RA-17" edge="1" parent="1" source="mx9uvtDNZHcr2Nceq_RA-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="mx9uvtDNZHcr2Nceq_RA-16" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="mx9uvtDNZHcr2Nceq_RA-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;" value="total=total * 0.90" vertex="1">
-          <mxGeometry height="60" width="120" x="720" y="680" as="geometry" />
-        </mxCell>
-        <mxCell id="mx9uvtDNZHcr2Nceq_RA-21" edge="1" parent="1" source="mx9uvtDNZHcr2Nceq_RA-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="mx9uvtDNZHcr2Nceq_RA-20" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="mx9uvtDNZHcr2Nceq_RA-16" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="&quot;final amount to pay: &quot; &amp;amp; total" vertex="1">
-          <mxGeometry height="60" width="120" x="630" y="880" as="geometry" />
-        </mxCell>
-        <mxCell id="mx9uvtDNZHcr2Nceq_RA-20" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#6a00ff;fontColor=#ffffff;strokeColor=#3700CC;" value="END" vertex="1">
-          <mxGeometry height="60" width="120" x="630" y="990" as="geometry" />
-        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
