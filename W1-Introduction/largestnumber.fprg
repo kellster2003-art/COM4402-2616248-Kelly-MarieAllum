@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="largestnumber"/>
+        <attribute name="authors" value="Kelly"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-19 01:41:39 PM"/>
+        <attribute name="created" value="S2VsbHk7S0VMTFktTUFSSUU7MjAyNi0xMi0xOTswMToxNjo1NCBQTTsyNTkz"/>
+        <attribute name="edited" value="S2VsbHk7S0VMTFktTUFSSUU7MjAyNi0xMi0xOTswMTo0MTozOSBQTTsxOzI3MDI="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="number1, number2, number3, largest" type="Real" array="False" size=""/>
+            <output expression="&quot;enter the first number&quot;" newline="True"/>
+            <input variable="number1"/>
+            <output expression="&quot;enter second number&quot;" newline="True"/>
+            <input variable="number2"/>
+            <output expression="&quot;enter the third number&quot;" newline="True"/>
+            <input variable="number3"/>
+            <assign variable="largest" expression="number1"/>
+            <if expression="number2&gt;largest">
+                <then>
+                    <assign variable="largest" expression="number2"/>
+                </then>
+                <else/>
+            </if>
+            <if expression="number3 &gt; largest">
+                <then>
+                    <assign variable="largest" expression="number3"/>
+                </then>
+                <else/>
+            </if>
+            <output expression="&quot;the largest number is&quot; &amp; largest" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
