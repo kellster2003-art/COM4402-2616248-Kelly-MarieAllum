@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="guessinggame"/>
+        <attribute name="authors" value="Kelly"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-19 10:44:59 PM"/>
+        <attribute name="created" value="S2VsbHk7S0VMTFktTUFSSUU7MjAyNi0xMi0xOTsxMDozMjoyNyBQTTsyNTkx"/>
+        <attribute name="edited" value="S2VsbHk7S0VMTFktTUFSSUU7MjAyNi0xMi0xOTsxMDo0NDo1OSBQTTsxOzI3MDc="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="secretnumber, guess" type="Integer" array="False" size=""/>
+            <assign variable="secretnumber" expression="random(50) +1"/>
+            <do expression="guess != secretnumber">
+                <output expression="&quot;guess the number between 1-50&quot;" newline="True"/>
+                <input variable="guess"/>
+                <if expression="guess &gt; secretnumber">
+                    <then>
+                        <output expression="&quot;too high&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <if expression="guess &lt; secretnumber">
+                            <then>
+                                <output expression="&quot;too low&quot;" newline="True"/>
+                            </then>
+                            <else>
+                                <output expression="&quot;correct&quot;" newline="True"/>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+            </do>
+        </body>
+    </function>
+</flowgorithm>
